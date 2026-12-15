@@ -6,7 +6,8 @@ modes), no mutators, no private or offline matches, standard ball and standard-s
 
 ## Download
 
-The replays are in this repo's [Releases](../../releases) as three zips, one per mode:
+The replays are in this repo's `1v1/`, `2v2/` and `3v3/` folders, and in its [Releases](../../releases) as three
+zips, one per mode (quicker than cloning the repo):
 
 | Mode | Replays | of them tournament games | Zip |
 |---|---|---|---|
